@@ -1,0 +1,14 @@
+# Go
+bin/
+*.exe
+*.out
+
+# SQLite database
+data/*.db
+
+# Node / frontend build (future)
+node_modules/
+dist/
+
+# OS
+.DS_Store
